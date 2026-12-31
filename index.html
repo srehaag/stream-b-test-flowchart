@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TEST PAGE - Got an eviction notice in Ontario?</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 1.125rem;
+      line-height: 1.5;
+      color: #1a1a1a;
+      background: #ffffff;
+      overflow-wrap: break-word;
+    }
+    .banner {
+      background: #ffdd00;
+      color: #000000;
+      border-bottom: 4px solid #000000;
+      padding: 0.75rem 1rem;
+      text-align: center;
+      font-weight: bold;
+    }
+    .banner p { margin: 0; }
+    .wrap { max-width: 36rem; margin: 0 auto; padding: 0 1rem 2rem; }
+    h1 { font-size: 1.6rem; line-height: 1.25; }
+    h2 { font-size: 1.3rem; margin-top: 2.5rem; }
+    a { color: #0b4f9c; }
+    a:focus { outline: 3px solid #000000; outline-offset: 2px; }
+
+    /* Flowchart */
+    .box {
+      border: 2px solid #1a1a1a;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      background: #ffffff;
+    }
+    .box p { margin: 0.25rem 0; }
+    .question { background: #e8f0fa; border-color: #0b4f9c; }
+    .stop { background: #f1f1f1; border-style: dashed; }
+    .label { font-weight: bold; }
+    .arrow { text-align: center; font-weight: bold; padding: 0.4rem 0; }
+    /* Each answer is indented, joined to its question by a line on the left. */
+    .branch { margin-left: 0.5rem; padding: 0.75rem 0 0 1rem; border-left: 4px solid #0b4f9c; }
+    .answer { font-weight: bold; margin: 0 0 0.25rem; }
+
+    .caution { border-left: 6px solid #1a1a1a; padding-left: 0.75rem; font-weight: bold; }
+    .text-version li { margin-bottom: 0.75rem; }
+    footer { border-top: 1px solid #767676; margin-top: 2.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="banner">
+      <p>TEST PAGE - do not rely on this information</p>
+    </div>
+    <div class="wrap" style="padding-bottom: 0;">
+      <h1>Got an eviction notice from your landlord in Ontario?</h1>
+      <p>Follow the questions below to see what to do next.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- The picture-style flowchart is hidden from screen readers.
+         They get the same content from the text version below.
+         Do not put links or buttons inside it. -->
+    <div class="flowchart" aria-hidden="true">
+      <div class="box question">
+        <p class="label">1. Start</p>
+        <p>Did you get a paper or message from your landlord telling you to move out?</p>
+      </div>
+
+      <div class="branch">
+        <p class="answer">If no:</p>
+        <div class="box stop">Stop: you do not have an eviction notice.</div>
+      </div>
+
+      <div class="arrow">If yes, go to step 2 &darr;</div>
+
+      <div class="box">
+        <p class="label">2. Know this</p>
+        <p>A notice from your landlord does not mean that you have to move out right away.</p>
+        <p>Only the Landlord and Tenant Board can order an eviction.</p>
+      </div>
+
+      <div class="arrow">&darr;</div>
+
+      <div class="box question">
+        <p class="label">3. Question</p>
+        <p>Did you also get a Notice of Hearing from the Landlord and Tenant Board?</p>
+      </div>
+
+      <div class="branch">
+        <p class="answer">If yes:</p>
+        <div class="box">
+          <p>Write down the date.</p>
+          <p>Get legal help as soon as you can.</p>
+          <p>Go to the hearing.</p>
+        </div>
+      </div>
+
+      <div class="branch">
+        <p class="answer">If no:</p>
+        <div class="box">
+          <p>Keep the notice.</p>
+          <p>Get legal help.</p>
+          <p>Watch for mail from the Board.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="caution">This page does not cover every situation. Get legal help.</p>
+
+    <section class="text-version" aria-labelledby="text-heading">
+      <h2 id="text-heading">The steps in text</h2>
+      <ol>
+        <li>
+          Did you get a paper or message from your landlord telling you to move out?
+          <ul>
+            <li>If no: stop. You do not have an eviction notice.</li>
+            <li>If yes: go to step 2.</li>
+          </ul>
+        </li>
+        <li>
+          A notice from your landlord does not mean that you have to move out right away.
+          Only the Landlord and Tenant Board can order an eviction. Go to step 3.
+        </li>
+        <li>
+          Did you also get a Notice of Hearing from the Landlord and Tenant Board?
+          <ul>
+            <li>If yes: write down the date, get legal help as soon as you can, and go to the hearing.</li>
+            <li>If no: keep the notice, get legal help, and watch for mail from the Board.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Sources</h2>
+      <ul>
+        <li><a href="https://tribunalsontario.ca/ltb/">Landlord and Tenant Board</a></li>
+        <li><a href="https://stepstojustice.ca/">Steps to Justice</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>This is a student project. It is not legal advice.</p>
+      <p>Law last checked: <time datetime="2026-12-31">December 31, 2026</time>.</p>
+    </footer>
+  </main>
+</body>
+</html>
